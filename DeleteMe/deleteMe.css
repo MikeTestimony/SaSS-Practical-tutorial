@@ -1,0 +1,26 @@
+:root{
+  --primary-color: #357ABD;
+  --text-color: white;
+  --hover-background-color: #285A8F;
+  --transform: translate(400px,-450px);
+}
+.card .buttons button.follow-btn:hover {
+  background-color: var(--hover-background-color);
+}
+  
+p{
+  color: var(--primary-color);
+}
+.card{
+  position: relativ;
+
+background-color: var(--primary-color);
+}
+.follow-btn{
+  /* transform: var(--transform); */
+  position: absolute;
+  top: 20px;
+}
+main{
+  position: relative;
+}
